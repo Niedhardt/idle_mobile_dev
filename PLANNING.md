@@ -399,7 +399,7 @@ does not record it, so the save format stays the same.
 | Done | Build the unlock popup for the blacksmith |
 | To do | User tries the unlock popup |
 
-### Mining (step 1 built)
+### Mining (steps 1 and 2 built)
 
 A sub-game where townsfolk work as miners and dig ores, which the blacksmith
 will use. Mostly AFK, with an active part that only ever gives rewards.
@@ -432,7 +432,7 @@ will use. Mostly AFK, with an active part that only ever gives rewards.
 | Done | Choose the numbers, and check the pacing with a simulation |
 | Done | Step 1: the mine, with miners, depths, ores, mine upgrades and the hero tab |
 | To do | User tries the mine |
-| To do | Step 2: rich veins, events, the banner and the testing button |
+| Done | Step 2: rich veins, events, the banner and the testing button |
 | To do | Step 3: the blacksmith, with bars from ore and orbs, tools and gear |
 
 Step 1, as built:
@@ -448,7 +448,22 @@ Step 1, as built:
 | Hero upgrades | Attack speed +2% a level, critical hits 1% chance a level for twice the damage, and regeneration 0.1% of the health a second a level. 80 levels each, 10 for each ore, from 40 to 60 ore, 1.25 times more a level. Critical hits show in red with "!". |
 | Saves | Version 11. |
 | Pacing | A simulated player, with 2 hours open and 22 hours closed a day, finishes every mine upgrade and mine hero upgrade on day 29, about 11 days after the transmutationist. The bars in step 3 will add to that. The mine does not depend on the battle, so a player who leaves Auto on finishes at the same time. |
-| Later | The upgrade for how often rich veins show up comes with the veins in step 2. |
+
+Step 2, as built:
+
+| Part | How it works |
+| --- | --- |
+| Rich veins | Appear only while the mine is on screen, every 3 minutes on average, at one of four places on the wall. They glow, shake and crack as they are tapped, and break after 5 taps for 10 hauls of ore from the deepest depth. Untapped, they fade after 40 seconds. |
+| Rich veins upgrade | 8 levels, one for each ore, 300 ore each. Each makes veins 15% of the starting rate more often, down to every 82 seconds. |
+| Events | One every 30 minutes on average, while playing or away. Up to 3 wait in the mine, in a strip of buttons under the scene. Each opens a small game in a popup, and closing it before winning keeps the event. |
+| Gem cave | Tap 8 gems. Each is worth 3 hauls of the deepest depth, given at the end. |
+| Lost kitten | Three pairs of eyes, one of which says "meow" every 2 seconds. Wrong eyes are bats that fly off. The kitten then digs at the deepest depth for 20 minutes, riding the minecart in the scene. |
+| Treasure cart | Tap the cart: half the time 20 gold times the player level squared, otherwise 5 orbs of the newest orb. |
+| Friendly mole | Tap the mole: the miners dig twice as fast for 10 minutes. It peeks out by the rock face meanwhile. |
+| Banner | Slides in below the top bar over whatever is open, except in the mine, and stays 5 seconds. Tapping it closes the popups and opens the mine. Events that happen while away show no banner; the welcome back popup counts them. |
+| Testing | An "Ev" button in the top bar of debug builds opens a popup that starts a rich vein or any event at once. |
+| Saves | Version 12, with the waiting events and the time left for the kitten and the mole. |
+| Pacing | The simulation does not count veins and events. They are a bonus for players who check in, and the kitten and the mole matter most early on. |
 
 ## Change log
 
@@ -456,6 +471,7 @@ Newest first.
 
 | Date | Repository | Branch | Change |
 | --- | --- | --- | --- |
+| 2027-01-01 | `idle_mobile_game` | `main` | The mine, step 2: rich veins and their upgrade, four events with small games, a banner over every screen, and a testing popup for them; save version 12 |
 | 2027-01-01 | `idle_mobile_game` | `main` | The mine, step 1: miners dig 8 ores at 40 depths, with mine upgrades and hero upgrades for attack speed, critical hits and regeneration, paid with ore; unlocked at Lv 10 where the blacksmith button was; save version 11 |
 | 2027-01-01 | `idle_mobile_dev` | `main` | Plan a mining sub-game: miners, one ore per orb with 5 depths each, rich veins, four events with an in-game banner and a testing button, hero upgrades paid with ore, and bars from ore and orbs at the blacksmith |
 | 2027-01-01 | `idle_mobile_game` | `main` | Orbs take half as long and unlock one at a time in the order of the materials, so wing orbs come after purple gel orbs; each price is one kind of orb; hero upgrades have 80 levels; save version 10 |
