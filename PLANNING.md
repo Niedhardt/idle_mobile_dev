@@ -107,7 +107,11 @@ After level 13, the game repeats that level.
 | Status | Task |
 | --- | --- |
 | Done | Decide what the first version contains |
-| Open | Build the first version in `idle_mobile_game` |
+| Done | Step 1: character, slimes, automatic attacks, the 13 levels and defeat |
+| Done | Step 2: finger damage, level arrows and the Auto toggle |
+| Done | Step 3: gold, slime resource and the five upgrades |
+| Done | Step 4: saving the game |
+| Open | User plays the first version and gives feedback |
 
 ## Change log
 
@@ -115,6 +119,8 @@ Newest first.
 
 | Date | Repository | Branch | Change |
 | --- | --- | --- | --- |
+| 2027-01-01 | `idle_mobile_game` | `feature/combat-loop` | Added finger damage, level arrows, Auto, choosing the number of enemies, gold and gel drops, five upgrades and saving |
+| 2027-01-01 | `idle_mobile_game` | `feature/combat-loop` | Added the character, slimes, automatic attacks, 13 levels and defeat |
 | 2027-01-01 | `idle_mobile_dev` | `docs/progression-plan` | Approved the main loop and the contents of the first playable version |
 | 2027-01-01 | `idle_mobile_dev` | `docs/progression-plan` | Corrected the plan so that each mix of enemies is its own level |
 | 2027-01-01 | `idle_mobile_dev` | `docs/progression-plan` | Added arrow limits, Auto after defeat and resource rules to the plan, and a Maybe list to `TODO.md` |
