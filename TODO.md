@@ -20,6 +20,7 @@ start on it.
 | 17 | Check the art at real phone sizes | Whatever we choose, test it on a small and a large phone. The game view is 360 x 640 and is scaled to the screen, so art with too few pixels looks blocky on large screens. | 2027-01-01 |
 | 18 | More blacksmith upgrades | The first version has smelting speed, the next bar type and the number of furnaces. Ideas for later: less gel per bar, a chance of an extra bar, and faster smelting while the app is closed. | 2027-01-01 |
 | 19 | Bars that need several resources | For now, 1 bar needs only its own gel. Later bars may need other resources too. | 2027-01-01 |
+| 20 | Gel of every colour for AFK players | With Auto on, the hero ends on stage 13, where only purple slimes live, so no green, blue or red gel comes in. Early bars then need the player to go down by hand. Ideas: a setting to farm the stage of the bar being smelted, a small chance of every gel on every stage, or stage 13 mixing all colours. | 2027-01-01 |
 
 ## Maybe
 
