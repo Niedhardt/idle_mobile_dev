@@ -6,9 +6,11 @@ to both repositories.
 
 ## Git
 
-- **Never push to `main` or `master`**, in any repository.
-- **Always work in a branch.** Check the current branch before changing files;
-  if it is `main` or `master`, create a branch first.
+- For now, work directly in `main`, in both repositories. Claude may commit
+  and push without asking first. This keeps early development fast; branches
+  and pull requests may come back closer to release.
+- Keep commits small and focused, with a clear message. Run the checks a
+  repository lists before committing.
 
 ## Required files
 

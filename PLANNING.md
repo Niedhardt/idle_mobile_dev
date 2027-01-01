@@ -256,6 +256,7 @@ Newest first.
 
 | Date | Repository | Branch | Change |
 | --- | --- | --- | --- |
+| 2027-01-01 | Both | `main` | Work now happens directly in `main`, and Claude commits and pushes without asking first |
 | 2027-01-01 | `idle_mobile_game` | `feature/slower-smithing` | Using a stage arrow turns Auto off, so the hero stays on the chosen stage |
 | 2027-01-01 | `idle_mobile_game` | `feature/slower-smithing` | Made smithing slower and its upgrades weaker, aiming at about two weeks for an AFK player, and made tapping the furnace take a share of the bar's time |
 | 2027-01-01 | `idle_mobile_dev` | `docs/slower-smithing` | Planned slower smithing and weaker upgrades |
