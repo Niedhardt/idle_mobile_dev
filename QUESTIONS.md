@@ -37,3 +37,22 @@ then moves the row to "Answered".
 | 23 | Progression | Does each slime colour drop its own resource? | For now, all slimes drop the same resource and stronger colours drop more. To be revisited, see [TODO.md](TODO.md) #11 | 2027-01-01 |
 | 24 | Progression | What comes after the last enemy we have drawn? | Not decided. Probably a new chapter, see [TODO.md](TODO.md) #5. Prestige within a chapter is a maybe, #7. | 2027-01-01 |
 | 25 | Progression | How many enemies does a new player start with? | 1 | 2027-01-01 |
+| 26 | Blacksmith | Where is the button that opens the blacksmith? | A Blacksmith button in the bottom bar, and a More button for further sub-games later. | 2027-01-01 |
+| 27 | Blacksmith | Is the blacksmith there from the start, or unlocked later? | At level 5, but of a new global player level. Enemies drop experience. See questions 38 to 40. | 2027-01-01 |
+| 28 | Blacksmith | Which bars are there? | Each slime colour drops its own gel, and each gel makes its own bar. One to one for now; later bars may need other resources ([TODO.md](TODO.md) #19). | 2027-01-01 |
+| 29 | Blacksmith | How does smelting work? | Select a bar and it smelts one after another. Slow at first. | 2027-01-01 |
+| 30 | Blacksmith | How many furnaces are there? | One furnace, and an upgrade for more. | 2027-01-01 |
+| 31 | Blacksmith | Does smelting continue while the player is in the battle? | Yes. | 2027-01-01 |
+| 32 | Blacksmith | Can the player tap to help, as in the battle? | Yes, but the effect is minimal. | 2027-01-01 |
+| 33 | Blacksmith | What do the blacksmith upgrades improve? | Smelting speed, the next bar type, and the number of furnaces for now. More ideas in [TODO.md](TODO.md) #18. | 2027-01-01 |
+| 34 | Blacksmith | What do the hero upgrades improve? | Yes: damage and health in percent, more gold, more gel, finger damage and finger size. | 2027-01-01 |
+| 35 | Blacksmith | Which view opens first, and what are the three views called? | Icons instead of names. | 2027-01-01 |
+| 36 | Blacksmith | Is the blacksmith cat the hero, or a townsperson? | A townsperson. | 2027-01-01 |
+| 37 | Blacksmith | What about the art? | Simple placeholder art for now. | 2027-01-01 |
+| 38 | Player level | What does the player level give, besides unlocking things? | Only unlocks for now. | 2027-01-01 |
+| 39 | Player level | How much experience do enemies give, and how fast do levels come? | Stronger slimes give more. The experience needed grows exponentially, about 1.5 times more per level. Level 5 after about 10 to 15 minutes. | 2027-01-01 |
+| 40 | Player level | Where is the player level shown? | In the top bar, as "Lv 3" with a thin experience bar. | 2027-01-01 |
+| 41 | Screen | The bottom bar is getting full. Should its buttons become icons too? | Yes, icons for Upgrades, Blacksmith and More, with a padlock and level on locked ones. | 2027-01-01 |
+| 42 | Screen | With four gels and four bars, where are they shown? | Gels and bars are shown in the blacksmith view, behind a small icon button at the top right. The battle's top bar shows gold, the player level, and a small icon button where the gel is shown now, which opens a popup with the gels. | 2027-01-01 |
+| 43 | Blacksmith | How slow is "slow at first"? | The first green bar takes 60 seconds and 10 green gel, for now. | 2027-01-01 |
+| 44 | Screen | The battle level and the player level both show as "Lv". Rename the battle level? | Yes, to Stage, for example "Stage 4". | 2027-01-01 |

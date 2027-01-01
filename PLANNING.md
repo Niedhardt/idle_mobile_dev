@@ -123,12 +123,74 @@ After level 13, the game repeats that level.
 | Done | User plays the first version and gives feedback |
 | Done | Move upgrades to a popup, make the level controls compact, and remove choosing the number of enemies |
 
+### Blacksmith, the first sub-game (approved, no code yet)
+
+Not a separate game, but another way to get stronger. Resources from the battle
+are smelted into bars, a new resource. Bars pay for upgrades to the blacksmith
+and to the hero, and later for other sub-games.
+
+| Part | How it works |
+| --- | --- |
+| Screen layout | The top bar of the battle shows gold on the left, the player level in the middle, and a small resources icon button on the right, where the gel is shown now. The button opens a popup with the gels the player has. The bottom bar has the level arrows and Auto, and icon buttons for Upgrades, Blacksmith and More. The battle level is renamed to Stage, for example "Stage 4", so it is not confused with the player level. Locked buttons show a padlock with the player level needed. |
+| Opening | A Blacksmith button in the bottom bar opens the blacksmith's view, which fills the screen and has a way back. A More button will hold further sub-games when they come. |
+| Unlocking | The blacksmith unlocks at player level 5. See "Player level" below. |
+| Screen | A blacksmith cat, who is a townsperson and not the hero, in front of a forge. Three icon buttons switch between the views. Smelting opens first. A small icon button at the top right shows the gels and bars the player has. |
+| Smelting view | The player picks a bar, and the furnace smelts one after another by itself while there is gel. It is slow at first: the first green bar takes 60 seconds and 10 green gel. |
+| Furnaces | One at first. An upgrade adds more, so several bars can smelt at once. |
+| Helping | Tapping the furnace speeds up the current bar, but only a little. |
+| Always running | Smelting continues while the player is in the battle, and the battle continues while the player is at the blacksmith. |
+| Blacksmith upgrades view | Smelting speed, the next bar type, and the number of furnaces. The first levels cost gel, later levels cost bars. |
+| Hero upgrades view | Paid with bars: damage and health in percent, more gold, more gel, finger damage and finger size. |
+| Art | Simple placeholder art until the art style is decided ([TODO.md](TODO.md) #13). |
+
+Resources:
+
+| Slime | Drops | Smelts into |
+| --- | --- | --- |
+| Green | Green gel | Green bar |
+| Blue | Blue gel | Blue bar |
+| Red | Red gel | Red bar |
+| Purple | Purple gel | Purple bar |
+
+For now, 1 bar needs only its own gel. Later bars may need other resources too.
+The green bar is available from the start, and the blacksmith upgrade unlocks
+the next colour.
+
+### Player level (approved, no code yet)
+
+A global level for the player, separate from the battle levels. Enemies drop
+experience, which raises it. It never resets, not even after a defeat. It is
+what unlocks the blacksmith, at player level 5.
+
+| Part | How it works |
+| --- | --- |
+| Experience | Every enemy drops it. Stronger slimes drop more. |
+| Levels | The experience needed grows exponentially, about 1.5 times more for each level. A new player reaches level 5 in about 10 to 15 minutes. |
+| Rewards | Only unlocks for now, such as the blacksmith at level 5 and later sub-games. |
+| Shown | In the top bar, as "Lv 3" with a thin experience bar. |
+
+All numbers go in the balance file, to adjust after playing.
+
+| Status | Task |
+| --- | --- |
+| Done | Describe the blacksmith |
+| Done | Answer questions 26 to 37 |
+| Done | Answer questions 38 to 43 |
+| Done | User approves the plan |
+| Open | Step 1: player level, experience, four gels with the resources popup, Stage naming and icon buttons |
+| Open | Step 2: the blacksmith view and smelting with one furnace |
+| Open | Step 3: blacksmith upgrades and hero upgrades |
+
 ## Change log
 
 Newest first.
 
 | Date | Repository | Branch | Change |
 | --- | --- | --- | --- |
+| 2027-01-01 | `idle_mobile_dev` | `docs/blacksmith-plan` | Plan approved. The battle level is renamed to Stage |
+| 2027-01-01 | `idle_mobile_dev` | `docs/blacksmith-plan` | Recorded answers on the player level, the screen layout and smelting speed. The gels are shown in a popup from a small icon button in the battle top bar |
+| 2027-01-01 | `idle_mobile_dev` | `docs/blacksmith-plan` | Recorded answers on the blacksmith, and added a player level with experience |
+| 2027-01-01 | `idle_mobile_dev` | `docs/blacksmith-plan` | Added the first draft of the blacksmith sub-game |
 | 2027-01-01 | `idle_mobile_game` | `feature/compact-ui` | Redrew the hero as a round mochi cat that blinks and breathes, and changed the ink and greys to warm browns |
 | 2027-01-01 | `idle_mobile_game` | `feature/compact-ui` | Replaced the hero with a chonky cat, for the cat kingdom theme |
 | 2027-01-01 | `idle_mobile_game` | `feature/compact-ui` | Moved upgrades to a popup, made the level controls a compact bottom bar, and removed choosing the number of enemies |
