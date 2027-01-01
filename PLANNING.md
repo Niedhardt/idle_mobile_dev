@@ -24,7 +24,7 @@ The main focus is AFK play: the game plays itself, and the player can help.
 
 | Part | How it works |
 | --- | --- |
-| Enemies | A group of enemies spawns on the screen. A new player starts with 1 enemy. An upgrade raises the maximum, and the player chooses how many to face. The game suggests about as many as the character can attack at once. |
+| Enemies | A group of enemies spawns on the screen. A new player starts with 1 enemy. The number is as many as the character can attack at once, up to a maximum that an upgrade raises. Letting the player choose is left out for now. |
 | Waves | When every enemy on the screen is dead, a new wave spawns. |
 | Attacking | The character attacks automatically, one enemy at a time at first. An upgrade lets it attack more at once. The player does not control which enemies it attacks. |
 | Turn order | The character always strikes first when a wave spawns. After that, enemies attack automatically at a fixed speed. |
@@ -32,6 +32,7 @@ The main focus is AFK play: the game plays itself, and the player can help.
 | Health | The character has a limited amount of health. Enemies may get a chance to drop health (not decided). |
 | Difficulty | The levels gradually replace one enemy with the next, stronger one in a fixed pattern. |
 | Defeat | When health runs out, the enemies go back to level 1. The player keeps all currency and upgrades, and Auto turns on. |
+| Screen layout | Gold and gel at the top. A compact bar at the bottom with the level arrows, Auto and an Upgrades button. Menus open as popups over the battle, which keeps running. |
 | Level controls | An up arrow, a down arrow and an "Auto" toggle. The arrows move one level at a time, from level 1 up to the highest level reached in the current run. With Auto on, levels advance by themselves. With Auto off, the same level repeats, so a strong enough player can farm its resource. |
 | Offline | The game progresses while closed, at a slower speed and for at most 24 hours. |
 
@@ -70,6 +71,14 @@ When the split is uneven, the number of stronger enemies is rounded to the
 nearest whole enemy, with exact halves rounded up.
 
 Art style: cute, simple pixel art. Colour variants reuse the same drawing.
+
+Art direction, from a reference image the user shared: round "mochi" cats
+where head and body are one soft blob, small ears, faces low on the head with
+dot or closed eyes, blush and a tiny mouth. Warm dark-brown outlines and ink,
+and soft pastel colours.
+
+Theme: a cat kingdom. The hero is a round, chonky yellow-orange tabby cat with
+a sword. It blinks and breathes. The townspeople are cats too, and arrive with the sub-games.
 
 For now, all slimes drop the same resource, and stronger colours drop more of it.
 Each new kind of enemy brings its own resource.
@@ -111,7 +120,8 @@ After level 13, the game repeats that level.
 | Done | Step 2: finger damage, level arrows and the Auto toggle |
 | Done | Step 3: gold, slime resource and the five upgrades |
 | Done | Step 4: saving the game |
-| Open | User plays the first version and gives feedback |
+| Done | User plays the first version and gives feedback |
+| Done | Move upgrades to a popup, make the level controls compact, and remove choosing the number of enemies |
 
 ## Change log
 
@@ -119,6 +129,9 @@ Newest first.
 
 | Date | Repository | Branch | Change |
 | --- | --- | --- | --- |
+| 2027-01-01 | `idle_mobile_game` | `feature/compact-ui` | Redrew the hero as a round mochi cat that blinks and breathes, and changed the ink and greys to warm browns |
+| 2027-01-01 | `idle_mobile_game` | `feature/compact-ui` | Replaced the hero with a chonky cat, for the cat kingdom theme |
+| 2027-01-01 | `idle_mobile_game` | `feature/compact-ui` | Moved upgrades to a popup, made the level controls a compact bottom bar, and removed choosing the number of enemies |
 | 2027-01-01 | `idle_mobile_game` | `feature/combat-loop` | Added finger damage, level arrows, Auto, choosing the number of enemies, gold and gel drops, five upgrades and saving |
 | 2027-01-01 | `idle_mobile_game` | `feature/combat-loop` | Added the character, slimes, automatic attacks, 13 levels and defeat |
 | 2027-01-01 | `idle_mobile_dev` | `docs/progression-plan` | Approved the main loop and the contents of the first playable version |
