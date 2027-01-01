@@ -131,16 +131,18 @@ material has its own orb, such as green gel orbs and green wing orbs.
 | Part | How it works |
 | --- | --- |
 | Orbs | 8 orbs, one for each material. Each takes only its own material. |
-| Recipes | Higher materials always need more: green, blue, red and purple gel orbs take 20, 30, 40 and 50 gel, and wing orbs 60, 70, 80 and 90 wings. Gel orbs take 5, 10, 20 and 40 minutes, and wing orbs twice as long as gel orbs of the same colour. |
+| Recipes | Higher materials always need more: green, blue, red and purple gel orbs take 20, 30, 40 and 50 gel, and wing orbs 60, 70, 80 and 90 wings. Gel orbs take 2.5, 5, 10 and 20 minutes, and wing orbs twice as long as gel orbs of the same colour. The times were halved after the first try. |
 | Fewer materials | A new upgrade with 8 levels. Each takes 5% off the materials per orb, up to 40%. An orb always needs at least 1. |
-| Next colour | Was "Next bar". Each level unlocks the gel orb and the wing orb of the next colour. |
-| Prices | What cost bars now costs gel orbs of the same colour. From blue on, prices also take wing orbs one colour weaker: a fifth as many, rounded up, for the transmutationist's upgrades, and a fifth as many, rounded, for the hero's. |
-| Saves | Version 9. Bars in older saves become gel orbs of the same colour. |
+| Next orb | Was "Next bar" and "Next colour". Each level unlocks the next orb in the order of the materials: all four gel orbs, then the wing orbs. Monsters added later put their orbs at the end. 7 levels, each paid with orbs of the last orb unlocked. |
+| Prices | Each price is one kind of orb, and prices move along the same order as the orbs unlock. Hero upgrades have 8 steps of 10 levels, one for each orb, so 80 levels. Prices that need several kinds of orb may come later ([TODO.md](TODO.md) #19). |
+| Saves | Version 10. Bars in older saves become gel orbs of the same colour, and the next colour level becomes the next orb level. |
+| Pacing | A simulated player, with 2 hours open and 22 hours closed a day, finishes every transmutationist and hero upgrade on day 18.1. The time to transmute sets the pace, so a player who leaves Auto on finishes at the same time: the hero is defeated on the bat stages and climbs again from stage 1, which brings in every material. |
 
 | Status | Task |
 | --- | --- |
 | Done | User chooses what wing orbs pay for and their recipe |
 | Done | Build orbs, prices with wing orbs and the upgrade for fewer materials |
+| Done | Halve the times, unlock orbs in order, and make each price one kind of orb |
 | To do | User tries the orbs and their numbers |
 
 ### Transmutationist (built)
@@ -403,6 +405,7 @@ Newest first.
 
 | Date | Repository | Branch | Change |
 | --- | --- | --- | --- |
+| 2027-01-01 | `idle_mobile_game` | `main` | Orbs take half as long and unlock one at a time in the order of the materials, so wing orbs come after purple gel orbs; each price is one kind of orb; hero upgrades have 80 levels; save version 10 |
 | 2027-01-01 | `idle_mobile_game` | `main` | The transmutationist makes an orb of each material instead of bars; prices from blue on also take wing orbs; a new upgrade for fewer materials; save version 9 |
 | 2027-01-01 | `idle_mobile_game` | `main` | Added the transmutationist, which took over everything the blacksmith did; the blacksmith button is locked until it is designed; save version 8 |
 | 2027-01-01 | `idle_mobile_game` | `main` | The bat stages have a cave background |

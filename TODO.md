@@ -18,7 +18,7 @@ start on it.
 | 15 | Add animation frames | With image files, each character can have separate frames for idle, attack, hit and defeat, played with Flame's sprite animations. Now the code squashes and rotates a single drawing. | 2027-01-01 |
 | 16 | Decide who makes the art | Options: draw it ourselves, hire an artist, or buy an asset pack. The game is meant for release, so any bought or commissioned art must allow commercial use. Be careful with AI-generated art, because its use in a commercial game can be unclear. Links to #3, the release plan. | 2027-01-01 |
 | 17 | Check the art at real phone sizes | Whatever we choose, test it on a small and a large phone. The game view is 360 x 640 and is scaled to the screen, so art with too few pixels looks blocky on large screens. | 2027-01-01 |
-| 18 | More transmutationist upgrades | It has transmuting speed, the next colour, the number of circles and fewer materials per orb. Ideas for later: a chance of an extra orb, and faster transmuting while the app is closed. | 2027-01-01 |
+| 18 | More transmutationist upgrades | It has transmuting speed, the next orb, the number of circles and fewer materials per orb. Ideas for later: a chance of an extra orb, and faster transmuting while the app is closed. | 2027-01-01 |
 | 19 | Prices that need several kinds of orb | From blue on, prices take gel orbs and wing orbs. More kinds of monster may add more. | 2027-01-01 |
 | 21 | An alchemist | A sub-game where players convert materials, such as one colour of gel into another, if they want to. Until then, players go back to earlier stages for the gel of weaker colours. This could become part of the transmutationist. | 2027-01-01 |
 
