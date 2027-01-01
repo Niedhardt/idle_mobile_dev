@@ -123,6 +123,26 @@ After level 13, the game repeats that level.
 | Done | User plays the first version and gives feedback |
 | Done | Move upgrades to a popup, make the level controls compact, and remove choosing the number of enemies |
 
+### Orbs (built)
+
+The user decided: the transmutationist makes orbs instead of bars, and each
+material has its own orb, such as green gel orbs and green wing orbs.
+
+| Part | How it works |
+| --- | --- |
+| Orbs | 8 orbs, one for each material. Each takes only its own material. |
+| Recipes | Higher materials always need more: green, blue, red and purple gel orbs take 20, 30, 40 and 50 gel, and wing orbs 60, 70, 80 and 90 wings. Gel orbs take 5, 10, 20 and 40 minutes, and wing orbs twice as long as gel orbs of the same colour. |
+| Fewer materials | A new upgrade with 8 levels. Each takes 5% off the materials per orb, up to 40%. An orb always needs at least 1. |
+| Next colour | Was "Next bar". Each level unlocks the gel orb and the wing orb of the next colour. |
+| Prices | What cost bars now costs gel orbs of the same colour. From blue on, prices also take wing orbs one colour weaker: a fifth as many, rounded up, for the transmutationist's upgrades, and a fifth as many, rounded, for the hero's. |
+| Saves | Version 9. Bars in older saves become gel orbs of the same colour. |
+
+| Status | Task |
+| --- | --- |
+| Done | User chooses what wing orbs pay for and their recipe |
+| Done | Build orbs, prices with wing orbs and the upgrade for fewer materials |
+| To do | User tries the orbs and their numbers |
+
 ### Transmutationist (built)
 
 The user decided: materials are not ores, so turning them into bars is the
@@ -383,6 +403,7 @@ Newest first.
 
 | Date | Repository | Branch | Change |
 | --- | --- | --- | --- |
+| 2027-01-01 | `idle_mobile_game` | `main` | The transmutationist makes an orb of each material instead of bars; prices from blue on also take wing orbs; a new upgrade for fewer materials; save version 9 |
 | 2027-01-01 | `idle_mobile_game` | `main` | Added the transmutationist, which took over everything the blacksmith did; the blacksmith button is locked until it is designed; save version 8 |
 | 2027-01-01 | `idle_mobile_game` | `main` | The bat stages have a cave background |
 | 2027-01-01 | `idle_mobile_game` | `main` | Added bats on stages 14 to 26, which drop wings; blue, red and purple bars also need wings; save version 7 |
