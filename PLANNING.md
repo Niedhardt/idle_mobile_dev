@@ -399,7 +399,7 @@ does not record it, so the save format stays the same.
 | Done | Build the unlock popup for the blacksmith |
 | To do | User tries the unlock popup |
 
-### Mining (being planned)
+### Mining (step 1 built)
 
 A sub-game where townsfolk work as miners and dig ores, which the blacksmith
 will use. Mostly AFK, with an active part that only ever gives rewards.
@@ -409,7 +409,7 @@ will use. Mostly AFK, with an active part that only ever gives rewards.
 | Loop | Miners dig ores, even while the app is closed. The blacksmith makes bars from ore and orbs, and the bars pay for miners' tools and hero gear. |
 | Bars | Each bar takes ore and an orb, such as copper ore and a green gel orb. Deeper ores need later orbs, so the battle, the transmutationist and mining all feed the blacksmith. |
 | Miners | The player starts with one miner. An upgrade adds more, like the circles at the transmutationist. |
-| Ores | One ore for each orb, in the same order: copper, tin, iron, silver, gold, platinum, cobalt and mithril now. Every new kind of monster adds 4 orbs and so 4 ores, so the mine never runs out. The bar of ore N takes orb N. |
+| Ores | One ore for each orb, in the same order: copper, tin, iron, silver, cobalt, platinum, titanium and mithril now. There is no gold ore, so it is not confused with the gold coins. Every new kind of monster adds 4 orbs and so 4 ores, so the mine never runs out. The bar of ore N takes orb N. |
 | Shafts | Each ore has 5 depths, so 40 depths now. A deeper depth gives more ore but digs slower. Miners are assigned to a depth and dig without stopping, like the circles transmute without stopping. |
 | Rich veins | Glowing veins appear on the mine face now and then. Tapping one a few times breaks it for a burst of ore. |
 | Events | Now and then something happens in the mine, such as a cave of gems. The player gets a notification wherever they are in the game, and a tap takes them there. Events never punish: missing one only means missing its reward. |
@@ -429,8 +429,26 @@ will use. Mostly AFK, with an active part that only ever gives rewards.
 | Done | User chooses: miners bought with an upgrade, shafts that always run, events with notifications and no punishment, and rich veins |
 | Done | User chooses: bars from ore and orbs, an in-game banner, events that wait while away, and the Blacksmith button at Lv 10 |
 | Done | User chooses: one ore per orb with 5 depths each, all four events, finding the kitten by its eyes, mining upgrades, new hero stats paid with ore, and tools and gear from bars |
-| To do | Choose the numbers, and check the pacing with a simulation |
-| To do | Build mining |
+| Done | Choose the numbers, and check the pacing with a simulation |
+| Done | Step 1: the mine, with miners, depths, ores, mine upgrades and the hero tab |
+| To do | User tries the mine |
+| To do | Step 2: rich veins, events, the banner and the testing button |
+| To do | Step 3: the blacksmith, with bars from ore and orbs, tools and gear |
+
+Step 1, as built:
+
+| Part | How it works |
+| --- | --- |
+| Button | The pickaxe button in the bottom bar, where the blacksmith's was. Locked until player level 10, which a new player reaches after about 50 minutes of play. |
+| Digging | One haul of the first depth of each ore takes a miner 30 seconds for copper, then 1, 2 min 15 s, 3, 4 min 30 s, 6, 9 and 12 minutes. The five depths of an ore take 1, 1.5, 2, 2.5 and 3 times as long and give 1 to 5 ore. Miners at the same depth share the haul, and moving a miner keeps what was dug. |
+| Miners | Each depth has buttons to add a miner, take one away, or move every miner there. A new miner goes to the deepest depth. Miners taken away are idle until sent somewhere. |
+| More miners | 10 levels, to 11 miners, from 60 copper up to 5,000 mithril, moving along the ores. |
+| Digging speed | 40 levels of +5%, 5 for each ore, from 100 ore, 1.6 times more a level. |
+| Next depth | 39 levels, paid with the ore of the deepest depth so far, from 150, 1.8 times more a level. |
+| Hero upgrades | Attack speed +2% a level, critical hits 1% chance a level for twice the damage, and regeneration 0.1% of the health a second a level. 80 levels each, 10 for each ore, from 40 to 60 ore, 1.25 times more a level. Critical hits show in red with "!". |
+| Saves | Version 11. |
+| Pacing | A simulated player, with 2 hours open and 22 hours closed a day, finishes every mine upgrade and mine hero upgrade on day 29, about 11 days after the transmutationist. The bars in step 3 will add to that. The mine does not depend on the battle, so a player who leaves Auto on finishes at the same time. |
+| Later | The upgrade for how often rich veins show up comes with the veins in step 2. |
 
 ## Change log
 
@@ -438,6 +456,7 @@ Newest first.
 
 | Date | Repository | Branch | Change |
 | --- | --- | --- | --- |
+| 2027-01-01 | `idle_mobile_game` | `main` | The mine, step 1: miners dig 8 ores at 40 depths, with mine upgrades and hero upgrades for attack speed, critical hits and regeneration, paid with ore; unlocked at Lv 10 where the blacksmith button was; save version 11 |
 | 2027-01-01 | `idle_mobile_dev` | `main` | Plan a mining sub-game: miners, one ore per orb with 5 depths each, rich veins, four events with an in-game banner and a testing button, hero upgrades paid with ore, and bars from ore and orbs at the blacksmith |
 | 2027-01-01 | `idle_mobile_game` | `main` | Orbs take half as long and unlock one at a time in the order of the materials, so wing orbs come after purple gel orbs; each price is one kind of orb; hero upgrades have 80 levels; save version 10 |
 | 2027-01-01 | `idle_mobile_game` | `main` | The transmutationist makes an orb of each material instead of bars; prices from blue on also take wing orbs; a new upgrade for fewer materials; save version 9 |
