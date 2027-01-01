@@ -23,6 +23,7 @@ Newest first.
 
 | Date | Repository | Branch | Change |
 | --- | --- | --- | --- |
+| 2027-01-01 | `idle_mobile_dev` | `docs/project-rules` | Added choosing the organisation ID to `TODO.md` |
 | 2027-01-01 | `idle_mobile_game` | `docs/project-setup` | Added the engine and platforms to `CLAUDE.md` and `README.md` |
 | 2027-01-01 | `idle_mobile_dev` | `docs/project-rules` | Recorded answers on engine, platforms, progression and release |
 | 2027-01-01 | `idle_mobile_game` | `docs/project-setup` | Added `.gitignore` for IDE files |
