@@ -178,7 +178,7 @@ All numbers go in the balance file, to adjust after playing.
 | Done | Answer questions 38 to 43 |
 | Done | User approves the plan |
 | Done | Step 1: player level, experience, four gels with the resources popup, Stage naming and icon buttons |
-| Open | Step 2: the blacksmith view and smelting with one furnace |
+| Done | Step 2: the blacksmith view and smelting with one furnace |
 | Open | Step 3: blacksmith upgrades and hero upgrades |
 
 ## Change log
@@ -187,6 +187,7 @@ Newest first.
 
 | Date | Repository | Branch | Change |
 | --- | --- | --- | --- |
+| 2027-01-01 | `idle_mobile_game` | `feature/blacksmith` | Step 2: added the blacksmith view with the furnace, anvil and a grey cat, smelting green bars (60 seconds and 10 green gel each, tapping takes off 0.5 seconds), gels and bars in the resources popup, placeholder upgrade views, and save version 3 |
 | 2027-01-01 | `idle_mobile_game` | `feature/player-level` | Step 1: added the player level and experience (level 5 after about 11 minutes), four gels in a resources popup, the Stage name, icon buttons with padlocks, save version 2, and a speed button (x1, x5, x20) in debug builds for testing |
 | 2027-01-01 | `idle_mobile_dev` | `docs/blacksmith-plan` | Plan approved. The battle level is renamed to Stage |
 | 2027-01-01 | `idle_mobile_dev` | `docs/blacksmith-plan` | Recorded answers on the player level, the screen layout and smelting speed. The gels are shown in a popup from a small icon button in the battle top bar |
