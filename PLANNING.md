@@ -287,12 +287,36 @@ with all of the player's stats.
 | Done | Build the stats popup |
 | To do | User tries the stats popup |
 
+### Unlock popups (built)
+
+The user asked for it: when something unlocks, a small popup says so, and Go
+takes the player there.
+
+| Part | How it works |
+| --- | --- |
+| When | On the level up that unlocks it. Only the blacksmith, at Lv 5, unlocks for now. |
+| Popup | "Blacksmith unlocked!", its icon and one line about what it does, with Later and Go. |
+| Go | Closes the other popups and opens the blacksmith. |
+| Later | Closes the popup. The button in the bottom bar is unlocked. |
+| While away | The popup shows after Collect in the welcome back popup. |
+| Several at once | They show one after the other. |
+| Adding more | Each unlock is one line in `model/unlock.dart` and one entry in `unlockInfo`. |
+
+If the app closes while the popup is open, it does not show again. The save
+does not record it, so the save format stays the same.
+
+| Status | Task |
+| --- | --- |
+| Done | Build the unlock popup for the blacksmith |
+| To do | User tries the unlock popup |
+
 ## Change log
 
 Newest first.
 
 | Date | Repository | Branch | Change |
 | --- | --- | --- | --- |
+| 2027-01-01 | `idle_mobile_game` | `main` | Added unlock popups: when the blacksmith unlocks, a popup with Go takes the player there |
 | 2027-01-01 | `idle_mobile_game` | `main` | Added a stats popup, opened by tapping the player level |
 | 2027-01-01 | `idle_mobile_game` | `main` | With Auto off, the hero stays on the chosen stage while away |
 | 2027-01-01 | `idle_mobile_game` | `main` | Removed the weaker gel: slimes drop only gel of their own colour, so players go back to earlier stages for it |
