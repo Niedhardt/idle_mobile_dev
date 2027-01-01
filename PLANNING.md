@@ -268,12 +268,32 @@ only purple slimes live, so no green, blue or red gel comes in.
 | Done | User asks to remove the weaker gel: players go back to earlier stages |
 | Done | With Auto off, the hero stays on the chosen stage while away, so players can farm gel offline |
 
+### Stats popup (built)
+
+The user asked for it: tapping the player level in the top bar opens a popup
+with all of the player's stats.
+
+| Group | Stats |
+| --- | --- |
+| Player | Level, experience towards the next level, total experience |
+| Battle | Damage, attack speed, damage per second, health, targets, enemies per wave |
+| Finger | Finger damage, its share of the hero's damage, finger size |
+| Drops | Gold chance, gold and gel multipliers |
+| Blacksmith | Smelting speed, furnaces, colours of bar. Shown once the blacksmith is unlocked. |
+| Record | Stage, highest stage this run, slimes defeated |
+
+| Status | Task |
+| --- | --- |
+| Done | Build the stats popup |
+| To do | User tries the stats popup |
+
 ## Change log
 
 Newest first.
 
 | Date | Repository | Branch | Change |
 | --- | --- | --- | --- |
+| 2027-01-01 | `idle_mobile_game` | `main` | Added a stats popup, opened by tapping the player level |
 | 2027-01-01 | `idle_mobile_game` | `main` | With Auto off, the hero stays on the chosen stage while away |
 | 2027-01-01 | `idle_mobile_game` | `main` | Removed the weaker gel: slimes drop only gel of their own colour, so players go back to earlier stages for it |
 | 2027-01-01 | `idle_mobile_game` | `main` | Every slime drops 1 gel of its own colour, instead of 1, 2, 4 and 8 |
