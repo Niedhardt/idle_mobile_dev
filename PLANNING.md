@@ -409,11 +409,18 @@ will use. Mostly AFK, with an active part that only ever gives rewards.
 | Loop | Miners dig ores, even while the app is closed. The blacksmith makes bars from ore and orbs, and the bars pay for miners' tools and hero gear. |
 | Bars | Each bar takes ore and an orb, such as copper ore and a green gel orb. Deeper ores need later orbs, so the battle, the transmutationist and mining all feed the blacksmith. |
 | Miners | The player starts with one miner. An upgrade adds more, like the circles at the transmutationist. |
-| Shafts | The mine has depths, each with its own ore. Miners are assigned to a depth and dig without stopping, like the circles transmute without stopping. |
+| Ores | One ore for each orb, in the same order: copper, tin, iron, silver, gold, platinum, cobalt and mithril now. Every new kind of monster adds 4 orbs and so 4 ores, so the mine never runs out. The bar of ore N takes orb N. |
+| Shafts | Each ore has 5 depths, so 40 depths now. A deeper depth gives more ore but digs slower. Miners are assigned to a depth and dig without stopping, like the circles transmute without stopping. |
 | Rich veins | Glowing veins appear on the mine face now and then. Tapping one a few times breaks it for a burst of ore. |
 | Events | Now and then something happens in the mine, such as a cave of gems. The player gets a notification wherever they are in the game, and a tap takes them there. Events never punish: missing one only means missing its reward. |
+| Kinds of event | Gem cave: tap the gems for a big burst of ore. Lost kitten: find the kitten, who then mines too for a while. Treasure cart: gold or orbs. Friendly mole: twice the digging speed for 10 minutes. |
+| Lost kitten | A dark tunnel with a few pairs of glowing eyes. Tap the pair that meows. A wrong pair is a bat that flaps away, and the player tries again. |
 | Notification | A small banner slides in at the top of whatever is open: the battle, the transmutationist or a popup. Tapping it opens the mine. No phone notifications. |
 | Away | Events that happen while the app is closed wait in the mine, up to a few at a time, until the player comes back and taps them. |
+| Mining upgrades | More miners, digging speed, the next depth, and how often rich veins show up. |
+| Hero upgrades | A hero tab in the mine, paid with ore, with stats the hero does not have yet: attack speed, critical hits and health regeneration. |
+| Bars pay for | Pickaxes for faster digging and lanterns for deeper depths, for the miners, and a weapon and armour for the hero. |
+| Testing | Debug builds get a button among the testing tools that starts any event or a rich vein at once, so each can be tried without waiting. Release builds never show it. |
 | Opening | The locked Blacksmith button becomes the mine, unlocked at player level 10 with the unlock popup. The blacksmith opens from inside the mine, as a forge by the entrance. |
 
 | Status | Task |
@@ -421,9 +428,8 @@ will use. Mostly AFK, with an active part that only ever gives rewards.
 | Done | Suggest a design |
 | Done | User chooses: miners bought with an upgrade, shafts that always run, events with notifications and no punishment, and rich veins |
 | Done | User chooses: bars from ore and orbs, an in-game banner, events that wait while away, and the Blacksmith button at Lv 10 |
-| To do | Choose the kinds of event and their rewards |
-| To do | Choose what tools and hero gear the bars pay for |
-| To do | Choose the ores, depths and numbers, and check the pacing with a simulation |
+| Done | User chooses: one ore per orb with 5 depths each, all four events, finding the kitten by its eyes, mining upgrades, new hero stats paid with ore, and tools and gear from bars |
+| To do | Choose the numbers, and check the pacing with a simulation |
 | To do | Build mining |
 
 ## Change log
@@ -432,7 +438,7 @@ Newest first.
 
 | Date | Repository | Branch | Change |
 | --- | --- | --- | --- |
-| 2027-01-01 | `idle_mobile_dev` | `main` | Plan a mining sub-game: miners, shafts, rich veins, events with an in-game banner, and bars from ore and orbs at the blacksmith |
+| 2027-01-01 | `idle_mobile_dev` | `main` | Plan a mining sub-game: miners, one ore per orb with 5 depths each, rich veins, four events with an in-game banner and a testing button, hero upgrades paid with ore, and bars from ore and orbs at the blacksmith |
 | 2027-01-01 | `idle_mobile_game` | `main` | Orbs take half as long and unlock one at a time in the order of the materials, so wing orbs come after purple gel orbs; each price is one kind of orb; hero upgrades have 80 levels; save version 10 |
 | 2027-01-01 | `idle_mobile_game` | `main` | The transmutationist makes an orb of each material instead of bars; prices from blue on also take wing orbs; a new upgrade for fewer materials; save version 9 |
 | 2027-01-01 | `idle_mobile_game` | `main` | Added the transmutationist, which took over everything the blacksmith did; the blacksmith button is locked until it is designed; save version 8 |
