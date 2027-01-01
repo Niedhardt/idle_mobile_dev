@@ -56,3 +56,7 @@ then moves the row to "Answered".
 | 42 | Screen | With four gels and four bars, where are they shown? | Gels and bars are shown in the blacksmith view, behind a small icon button at the top right. The battle's top bar shows gold, the player level, and a small icon button where the gel is shown now, which opens a popup with the gels. | 2027-01-01 |
 | 43 | Blacksmith | How slow is "slow at first"? | The first green bar takes 60 seconds and 10 green gel, for now. | 2027-01-01 |
 | 44 | Screen | The battle level and the player level both show as "Lv". Rename the battle level? | Yes, to Stage, for example "Stage 4". | 2027-01-01 |
+| 45 | Offline | How much slower than playing should offline be? | Half speed. | 2027-01-01 |
+| 46 | Offline | Should offline time move the hero up stages? | Yes, let the hero move up stages. | 2027-01-01 |
+| 47 | Offline | Should smelting continue while the app is closed? | Yes, also at half speed. | 2027-01-01 |
+| 48 | Offline | What should the welcome back popup show? | As suggested: the time away, the gold, each gel and the experience, and a Collect button. | 2027-01-01 |
