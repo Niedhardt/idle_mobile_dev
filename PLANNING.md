@@ -241,7 +241,7 @@ A simulated AFK player, counted as 2 hours open and 22 hours closed a day:
 
 The simulated player goes down to the stage where the slime of the colour it
 needs lives. A player who leaves Auto on ends on stage 13, where only purple
-slimes live, and then got no green gel at all. See "Gel of every colour for AFK players".
+slimes live, and then gets no green gel at all. See "Gel by stage".
 
 | Status | Task |
 | --- | --- |
@@ -250,24 +250,22 @@ slimes live, and then got no green gel at all. See "Gel of every colour for AFK 
 | Done | Change the numbers and check them with a simulation |
 | Open | User tries the new pacing |
 
-### Gel of every colour for AFK players (built)
+### Gel by stage (built)
 
 From [TODO.md](TODO.md) #20. With Auto on, the hero ends on stage 13, where
-only purple slimes live, so no green, blue or red gel came in.
+only purple slimes live, so no green, blue or red gel comes in.
 
 | Part | How it works |
 | --- | --- |
-| Drops | Every slime drops 1 gel of its own colour and 1 gel of each weaker colour. A purple slime gives 1 gel of every colour. The hero's gel upgrade adds to these too. |
-| Farming | Going down by hand does not give more gel of a colour. Stronger slimes give more colours. |
-| Result | A simulated player who never touches the arrows finishes every smithing upgrade on day 16.6, the same as a player who farms. Smelting time, not gel, sets the pace. |
-
-The number is `weakerGel` in the balance file.
+| Drops | Every slime drops 1 gel of its own colour, and nothing else. |
+| Getting gel | Players go back to earlier stages for the gel of weaker colours. An alchemist who converts resources may come later ([TODO.md](TODO.md) #21). |
+| Result | A simulated player who goes down to the stage of the colour it needs finishes every smithing upgrade on day 16.6. A player who never touches the arrows gets stuck early, without green gel. |
 
 | Status | Task |
 | --- | --- |
-| Done | Choose a way: drops of weaker gel, picked by Claude from the TODO's ideas |
-| Done | Build it and check it with the simulation |
-| Done | User asks for 1 gel per slime instead of 1, 2, 4 and 8. The simulation still finishes on day 16.6. |
+| Done | Try drops of weaker gel from every slime |
+| Done | User asks for 1 gel per slime instead of 1, 2, 4 and 8 |
+| Done | User asks to remove the weaker gel: players go back to earlier stages |
 
 ## Change log
 
@@ -275,6 +273,7 @@ Newest first.
 
 | Date | Repository | Branch | Change |
 | --- | --- | --- | --- |
+| 2027-01-01 | `idle_mobile_game` | `main` | Removed the weaker gel: slimes drop only gel of their own colour, so players go back to earlier stages for it |
 | 2027-01-01 | `idle_mobile_game` | `main` | Every slime drops 1 gel of its own colour, instead of 1, 2, 4 and 8 |
 | 2027-01-01 | `idle_mobile_game` | `main` | Every slime also drops 1 gel of each weaker colour, so AFK players on stage 13 get every colour |
 | 2027-01-01 | Both | `main` | Work now happens directly in `main`, and Claude commits and pushes without asking first |
