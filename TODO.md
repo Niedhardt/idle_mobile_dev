@@ -19,8 +19,8 @@ start on it.
 | 16 | Decide who makes the art | Options: draw it ourselves, hire an artist, or buy an asset pack. The game is meant for release, so any bought or commissioned art must allow commercial use. Be careful with AI-generated art, because its use in a commercial game can be unclear. Links to #3, the release plan. | 2027-01-01 |
 | 17 | Check the art at real phone sizes | Whatever we choose, test it on a small and a large phone. The game view is 360 x 640 and is scaled to the screen, so art with too few pixels looks blocky on large screens. | 2027-01-01 |
 | 18 | More blacksmith upgrades | The first version has smelting speed, the next bar type and the number of furnaces. Ideas for later: less gel per bar, a chance of an extra bar, and faster smelting while the app is closed. | 2027-01-01 |
-| 19 | Bars that need several resources | For now, 1 bar needs only its own gel. Later bars may need other resources too. | 2027-01-01 |
-| 21 | An alchemist | A sub-game where players convert resources, such as one colour of gel into another, if they want to. Until then, players go back to earlier stages for the gel of weaker colours. | 2027-01-01 |
+| 19 | Bars that need several materials | For now, 1 bar needs only gel of its own colour. Later bars may need materials from other monsters too. | 2027-01-01 |
+| 21 | An alchemist | A sub-game where players convert materials, such as one colour of gel into another, if they want to. Until then, players go back to earlier stages for the gel of weaker colours. | 2027-01-01 |
 
 ## Maybe
 

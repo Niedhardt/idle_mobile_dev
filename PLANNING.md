@@ -268,6 +268,22 @@ only purple slimes live, so no green, blue or red gel comes in.
 | Done | User asks to remove the weaker gel: players go back to earlier stages |
 | Done | With Auto off, the hero stays on the chosen stage while away, so players can farm gel offline |
 
+### Materials (built)
+
+The user decided: what monsters drop is called materials, because later
+monsters will not be slimes. Each kind of monster drops its own material.
+
+| Part | How it works |
+| --- | --- |
+| Name | "Materials" for the group. Slimes drop gel: green, blue, red and purple gel. Later monsters drop their own material. |
+| Blacksmith | Bars are smelted from a material. Upgrade prices are in materials or bars. |
+| Hero upgrade | "More gel" is now "More materials". |
+| Saves | Version 6. Older saves still load: their gel becomes the gel material of the same colour. |
+
+| Status | Task |
+| --- | --- |
+| Done | Rename gel to materials, with gel as the slimes' material |
+
 ### Stats popup (built)
 
 The user asked for it: tapping the player level in the top bar opens a popup
@@ -316,6 +332,7 @@ Newest first.
 
 | Date | Repository | Branch | Change |
 | --- | --- | --- | --- |
+| 2027-01-01 | `idle_mobile_game` | `main` | Renamed gel to materials: each kind of monster drops its own material, and slimes drop gel; save version 6 |
 | 2027-01-01 | `idle_mobile_game` | `main` | Added unlock popups: when the blacksmith unlocks, a popup with Go takes the player there |
 | 2027-01-01 | `idle_mobile_game` | `main` | Added a stats popup, opened by tapping the player level |
 | 2027-01-01 | `idle_mobile_game` | `main` | With Auto off, the hero stays on the chosen stage while away |
