@@ -291,6 +291,7 @@ like at any stage it cannot clear.
 | Done | User chooses the monster, where it appears and what its material is for |
 | Done | Build bats, wings and bars that need wings |
 | To do | User tries the bats and their numbers |
+| Done | A cave background for the bat stages, from [TODO.md](TODO.md) #22: light stone, stalactites, rocks and glowing crystals. The slime stages keep the meadow. |
 
 ### Materials (built)
 
@@ -356,6 +357,7 @@ Newest first.
 
 | Date | Repository | Branch | Change |
 | --- | --- | --- | --- |
+| 2027-01-01 | `idle_mobile_game` | `main` | The bat stages have a cave background |
 | 2027-01-01 | `idle_mobile_game` | `main` | Added bats on stages 14 to 26, which drop wings; blue, red and purple bars also need wings; save version 7 |
 | 2027-01-01 | `idle_mobile_game` | `main` | Renamed gel to materials: each kind of monster drops its own material, and slimes drop gel; save version 6 |
 | 2027-01-01 | `idle_mobile_game` | `main` | Added unlock popups: when the blacksmith unlocks, a popup with Go takes the player there |

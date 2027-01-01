@@ -21,7 +21,6 @@ start on it.
 | 18 | More blacksmith upgrades | The first version has smelting speed, the next bar type and the number of furnaces. Ideas for later: less gel per bar, a chance of an extra bar, and faster smelting while the app is closed. | 2027-01-01 |
 | 19 | Bars that need several materials | Blue, red and purple bars now need wings too. More kinds of monster may add more. | 2027-01-01 |
 | 21 | An alchemist | A sub-game where players convert materials, such as one colour of gel into another, if they want to. Until then, players go back to earlier stages for the gel of weaker colours. | 2027-01-01 |
-| 22 | A look for each kind of stage | The bat stages use the same meadow as the slimes. They could have their own background, such as a cave at dusk. | 2027-01-01 |
 
 ## Maybe
 
