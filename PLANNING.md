@@ -123,7 +123,7 @@ After level 13, the game repeats that level.
 | Done | User plays the first version and gives feedback |
 | Done | Move upgrades to a popup, make the level controls compact, and remove choosing the number of enemies |
 
-### Blacksmith, the first sub-game (approved, no code yet)
+### Blacksmith, the first sub-game (approved, built)
 
 Not a separate game, but another way to get stronger. Resources from the battle
 are smelted into bars, a new resource. Bars pay for upgrades to the blacksmith
@@ -156,7 +156,7 @@ For now, 1 bar needs only its own gel. Later bars may need other resources too.
 The green bar is available from the start, and the blacksmith upgrade unlocks
 the next colour.
 
-### Player level (approved, no code yet)
+### Player level (approved, built)
 
 A global level for the player, separate from the battle levels. Enemies drop
 experience, which raises it. It never resets, not even after a defeat. It is
@@ -182,12 +182,40 @@ All numbers go in the balance file, to adjust after playing.
 | Done | Step 3: blacksmith upgrades and hero upgrades |
 | Open | User tries the pacing of the blacksmith and its upgrades |
 
+### Offline progress (approved, built)
+
+The game keeps earning while it is closed, at half speed and for at most
+24 hours. It also catches up when the app comes back from the background.
+
+| Part | How it works |
+| --- | --- |
+| Time away | The save records the time. On start, the time since then counts, up to 24 hours. Less than 1 minute counts as nothing. If the clock went backwards, nothing is given. |
+| How much slower | Half the speed of playing with the app open. 2 hours away count as 1 hour of play. |
+| What is earned | The battle is played in the background for that time, with Auto on and the hero's current upgrades, but no finger and no buying. The hero moves up stages and can be defeated, just as when playing. |
+| Long absences | To start quickly, at most 1 hour of battle is played in full. For the rest, the gold, gel and experience per second of the last 30 minutes is used. |
+| Stage afterwards | The hero starts a new run on the highest stage it cleared while away, with full health. It does not end on a stage it cannot hold. |
+| Blacksmith | Smelting continues at half speed, with the gel that was there and the gel earned. |
+| Welcome back | A popup shows the time away, the gold, each gel, the bars, the experience and the stages, with a Collect button. |
+| Testing | A testing button in debug builds pretends the app was away for 1 hour, to see the popup without waiting. |
+
+All numbers go in the balance file.
+
+| Status | Task |
+| --- | --- |
+| Done | Describe offline progress |
+| Done | Answer questions 45 to 48 |
+| Done | User approves the plan |
+| Done | Build offline progress |
+| Done | User chooses where the hero ends: the highest stage cleared |
+
 ## Change log
 
 Newest first.
 
 | Date | Repository | Branch | Change |
 | --- | --- | --- | --- |
+| 2027-01-01 | `idle_mobile_game` | `feature/offline-progress` | Added offline progress: the time away plays at half speed for up to 24 hours, also after the app was in the background; the hero ends on the highest stage cleared; smelting continues; a welcome back popup; a "+1h" testing button; save version 5 |
+| 2027-01-01 | `idle_mobile_dev` | `docs/offline-plan` | Added offline progress: half speed, up to 24 hours, moving up stages, and smelting at half speed |
 | 2027-01-01 | `idle_mobile_game` | `feature/blacksmith-upgrades` | Step 3: added blacksmith upgrades (smelting speed, next bar, furnaces; gel first, then bars) and hero upgrades paid with bars (damage, health, gold, gel, finger damage, finger size), and save version 4 |
 | 2027-01-01 | `idle_mobile_game` | `feature/blacksmith` | Step 2: added the blacksmith view with the furnace, anvil and a grey cat, smelting green bars (60 seconds and 10 green gel each, tapping takes off 0.5 seconds), gels and bars in the resources popup, placeholder upgrade views, and save version 3 |
 | 2027-01-01 | `idle_mobile_game` | `feature/player-level` | Step 1: added the player level and experience (level 5 after about 11 minutes), four gels in a resources popup, the Stage name, icon buttons with padlocks, save version 2, and a speed button (x1, x5, x20) in debug builds for testing |
