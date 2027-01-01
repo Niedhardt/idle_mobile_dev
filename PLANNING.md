@@ -399,7 +399,7 @@ does not record it, so the save format stays the same.
 | Done | Build the unlock popup for the blacksmith |
 | To do | User tries the unlock popup |
 
-### Mining (steps 1 and 2 built)
+### Mining and the blacksmith (built)
 
 A sub-game where townsfolk work as miners and dig ores, which the blacksmith
 will use. Mostly AFK, with an active part that only ever gives rewards.
@@ -433,7 +433,9 @@ will use. Mostly AFK, with an active part that only ever gives rewards.
 | Done | Step 1: the mine, with miners, depths, ores, mine upgrades and the hero tab |
 | To do | User tries the mine |
 | Done | Step 2: rich veins, events, the banner and the testing button |
-| To do | Step 3: the blacksmith, with bars from ore and orbs, tools and gear |
+| Done | User chooses: bars smelted over time in forges, a lantern for each new ore, one sword and one armour with levels, and pickaxe levels |
+| Done | Step 3: the blacksmith, with bars from ore and orbs, tools and gear |
+| To do | User tries the blacksmith and its pacing |
 
 Step 1, as built:
 
@@ -465,12 +467,28 @@ Step 2, as built:
 | Saves | Version 12, with the waiting events and the time left for the kitten and the mole. |
 | Pacing | The simulation does not count veins and events. They are a bonus for players who check in, and the kitten and the mole matter most early on. |
 
+Step 3, as built:
+
+| Part | How it works |
+| --- | --- |
+| Opening | An anvil button in the mine's top bar opens the blacksmith, with the forge, the anvil and a brown blacksmith cat. Tabs: smelting, tools and gear. |
+| Smelting | The player picks one bar. Each forge takes its ore and one orb of the same place in the order, then smelts it over time, one bar after another while there is ore and orbs, in the battle, in the mine or away. Tapping the forge takes 0.5% of a bar's time off every bar. Stop gives back the ore and orbs of bars not done, so the ore can pay for the next depth. |
+| Bars | Copper 20 ore and 2 minutes, then tin 25 and 3, iron 30 and 4, silver 35 and 5, cobalt 40 and 7, platinum 45 and 9, titanium 50 and 12, mithril 60 and 15. A bar unlocks when the mine reaches its ore. |
+| Forge upgrades | Smelting speed: 40 levels of +5%, 5 for each bar, from 3 bars, 1.5 times more a level. Forges: 3 more, for 10 copper, 10 iron and 10 cobalt bars, and 10 titanium bars for a fifth. |
+| Pickaxe | 40 levels of +4% digging, from 4 bars, 1.4 times more a level. |
+| Lanterns | 7, one for each ore but the last, 8 bars each. The first depth of each ore after copper needs the lantern of the ore before it, and the Next depth row says so. |
+| Gear | A sword, +5% damage a level, and armour, +5% health a level. 40 levels each, from 4 bars, 1.4 times more a level. |
+| Stats and away | The stats popup has a Blacksmith group. The forges keep going while away, and the welcome back popup shows the bars made. |
+| Saves | Version 13, with the smithing levels and the forges. |
+| Pacing | The simulated player reaches the first lantern on day 0.8, finishes the hero and transmutationist on day 21, the blacksmith on day 28, and everything on day 31, up from 29. |
+
 ## Change log
 
 Newest first.
 
 | Date | Repository | Branch | Change |
 | --- | --- | --- | --- |
+| 2027-01-01 | `idle_mobile_game` | `main` | The blacksmith, step 3 of the mine: forges smelt bars from ore and orbs, which pay for smelting speed, forges, pickaxes, a lantern for each new ore, a sword and armour; save version 13 |
 | 2027-01-01 | `idle_mobile_game` | `main` | The mine, step 2: rich veins and their upgrade, four events with small games, a banner over every screen, and a testing popup for them; save version 12 |
 | 2027-01-01 | `idle_mobile_game` | `main` | The mine, step 1: miners dig 8 ores at 40 depths, with mine upgrades and hero upgrades for attack speed, critical hits and regeneration, paid with ore; unlocked at Lv 10 where the blacksmith button was; save version 11 |
 | 2027-01-01 | `idle_mobile_dev` | `main` | Plan a mining sub-game: miners, one ore per orb with 5 depths each, rich veins, four events with an in-game banner and a testing button, hero upgrades paid with ore, and bars from ore and orbs at the blacksmith |
