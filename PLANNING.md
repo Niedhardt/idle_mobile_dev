@@ -123,7 +123,33 @@ After level 13, the game repeats that level.
 | Done | User plays the first version and gives feedback |
 | Done | Move upgrades to a popup, make the level controls compact, and remove choosing the number of enemies |
 
-### Blacksmith, the first sub-game (approved, built)
+### Transmutationist (built)
+
+The user decided: materials are not ores, so turning them into bars is the
+transmutationist's work, not the blacksmith's. Everything the blacksmith did
+moved to the transmutationist. The blacksmith will use the bars later, in a
+design still to come.
+
+| Part | How it works |
+| --- | --- |
+| What moved | All three tabs: making bars, its upgrades and the hero upgrades. |
+| Words | Transmute instead of smelt, and glowing transmutation circles instead of furnaces: "Transmuting speed", "Next bar", "Circles". |
+| Look | A cream cat in a purple robe and pointed hat, in a purple stone study with shelves of bottles. While transmuting, the circle on the floor glows, its runes turn and the bar floats in a column of light. Tapping the circle makes it pulse and helps a little. |
+| Button | A flask button in the bottom bar, unlocked at Lv 5 with the unlock popup. The Blacksmith button stays, locked, and says the blacksmith comes later. |
+| Saves | Version 8. Older saves keep their upgrades, bars and the bar being made. |
+
+| Status | Task |
+| --- | --- |
+| Done | User chooses what moves, the words, the look and the button |
+| Done | Build the transmutationist |
+| To do | User tries the transmutationist |
+| To do | Design what the blacksmith does with the bars |
+
+### Blacksmith, the first sub-game (approved, built, now the transmutationist)
+
+Now the transmutationist: see "Transmutationist" above. The rest of this
+section is kept as it was decided.
+
 
 Not a separate game, but another way to get stronger. Resources from the battle
 are smelted into bars, a new resource. Bars pay for upgrades to the blacksmith
@@ -357,6 +383,7 @@ Newest first.
 
 | Date | Repository | Branch | Change |
 | --- | --- | --- | --- |
+| 2027-01-01 | `idle_mobile_game` | `main` | Added the transmutationist, which took over everything the blacksmith did; the blacksmith button is locked until it is designed; save version 8 |
 | 2027-01-01 | `idle_mobile_game` | `main` | The bat stages have a cave background |
 | 2027-01-01 | `idle_mobile_game` | `main` | Added bats on stages 14 to 26, which drop wings; blue, red and purple bars also need wings; save version 7 |
 | 2027-01-01 | `idle_mobile_game` | `main` | Renamed gel to materials: each kind of monster drops its own material, and slimes drop gel; save version 6 |
