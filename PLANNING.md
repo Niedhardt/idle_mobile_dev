@@ -241,7 +241,7 @@ A simulated AFK player, counted as 2 hours open and 22 hours closed a day:
 
 The simulated player goes down to the stage where the slime of the colour it
 needs lives. A player who leaves Auto on ends on stage 13, where only purple
-slimes live, and then gets no green gel at all ([TODO.md](TODO.md) #20).
+slimes live, and then got no green gel at all. See "Gel of every colour for AFK players".
 
 | Status | Task |
 | --- | --- |
@@ -250,12 +250,31 @@ slimes live, and then gets no green gel at all ([TODO.md](TODO.md) #20).
 | Done | Change the numbers and check them with a simulation |
 | Open | User tries the new pacing |
 
+### Gel of every colour for AFK players (built)
+
+From [TODO.md](TODO.md) #20. With Auto on, the hero ends on stage 13, where
+only purple slimes live, so no green, blue or red gel came in.
+
+| Part | How it works |
+| --- | --- |
+| Drops | Every slime also drops 1 gel of each weaker colour. A purple slime gives 8 purple, 1 red, 1 blue and 1 green gel. The hero's gel upgrade adds to these too. |
+| Farming | A slime's own stage still gives far more of its colour, so going down by hand is still worth it for a player in a hurry. |
+| Result | A simulated player who never touches the arrows finishes every smithing upgrade on day 16.6, the same as a player who farms. Smelting time, not gel, sets the pace. |
+
+The number is `weakerGel` in the balance file.
+
+| Status | Task |
+| --- | --- |
+| Done | Choose a way: drops of weaker gel, picked by Claude from the TODO's ideas |
+| Done | Build it and check it with the simulation |
+
 ## Change log
 
 Newest first.
 
 | Date | Repository | Branch | Change |
 | --- | --- | --- | --- |
+| 2027-01-01 | `idle_mobile_game` | `main` | Every slime also drops 1 gel of each weaker colour, so AFK players on stage 13 get every colour |
 | 2027-01-01 | Both | `main` | Work now happens directly in `main`, and Claude commits and pushes without asking first |
 | 2027-01-01 | `idle_mobile_game` | `feature/slower-smithing` | Using a stage arrow turns Auto off, so the hero stays on the chosen stage |
 | 2027-01-01 | `idle_mobile_game` | `feature/slower-smithing` | Made smithing slower and its upgrades weaker, aiming at about two weeks for an AFK player, and made tapping the furnace take a share of the bar's time |
