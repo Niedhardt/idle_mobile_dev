@@ -33,7 +33,7 @@ The main focus is AFK play: the game plays itself, and the player can help.
 | Difficulty | The levels gradually replace one enemy with the next, stronger one in a fixed pattern. |
 | Defeat | When health runs out, the enemies go back to level 1. The player keeps all currency and upgrades, and Auto turns on. |
 | Screen layout | Gold and gel at the top. A compact bar at the bottom with the level arrows, Auto and an Upgrades button. Menus open as popups over the battle, which keeps running. |
-| Level controls | An up arrow, a down arrow and an "Auto" toggle. The arrows move one level at a time, from level 1 up to the highest level reached in the current run. With Auto on, levels advance by themselves. With Auto off, the same level repeats, so a strong enough player can farm its resource. |
+| Level controls | An up arrow, a down arrow and an "Auto" toggle. The arrows move one level at a time, from level 1 up to the highest level reached in the current run. With Auto on, levels advance by themselves. With Auto off, the same level repeats, so a strong enough player can farm its resource. Using an arrow turns Auto off, so the hero stays on the chosen level. |
 | Offline | The game progresses while closed, at a slower speed and for at most 24 hours. |
 
 Drops:
@@ -208,12 +208,57 @@ All numbers go in the balance file.
 | Done | Build offline progress |
 | Done | User chooses where the hero ends: the highest stage cleared |
 
+### Slower smithing (approved, built)
+
+Smithing should take time, as this is an AFK game, and its upgrades should be
+weaker. The aim is that an AFK player finishes every smithing upgrade in about
+two weeks.
+
+| Part | Before | Now |
+| --- | --- | --- |
+| Time per bar | 1, 2, 4 and 8 minutes | 5, 10, 20 and 40 minutes |
+| Gel per bar | 10 | 20, 30, 40 and 50 |
+| Tapping the furnace | 0.5 seconds off | 0.5% of the bar's time off: 1.5 seconds for green, 12 for purple |
+| Next bar colour | 3 green, 5 blue, 8 red bars | 25 green, 40 blue, 60 red bars |
+| Extra furnaces | 60 blue gel, 6 blue bars, 6 red bars | 50 blue, 80 red, 120 purple bars |
+| Smelting speed | 10 levels of +20% | 20 levels of +5%: 100 to 400 green gel, then 10 to 50 bars of each colour |
+| Hero: damage, health | +10% a level | +3% a level |
+| Hero: gold, gel | +10% a level | +4% a level |
+| Hero: finger damage, size | +5% and +6 a level | +2% and +3 a level |
+| Hero: prices | 1 to 2 bars, 1.5 times more a level, next colour every 5 levels, 20 levels | 3 to 4 bars, 1.2 times more a level, next colour every 10 levels, 40 levels |
+
+A simulated AFK player, counted as 2 hours open and 22 hours closed a day:
+
+| Day | What happens |
+| --- | --- |
+| 0 | The blacksmith unlocks after about 12 minutes of play. The first hero upgrade follows about 10 minutes later. |
+| 2.5 | Blue bars |
+| 5.6 | The second furnace |
+| 7.8 | Purple bars |
+| 10 | Smelting speed is at its highest level |
+| 11 | The fourth and last furnace |
+| 16.6 | Every smithing upgrade is done |
+
+The simulated player goes down to the stage where the slime of the colour it
+needs lives. A player who leaves Auto on ends on stage 13, where only purple
+slimes live, and then gets no green gel at all ([TODO.md](TODO.md) #20).
+
+| Status | Task |
+| --- | --- |
+| Done | Suggest slower smithing and weaker upgrades |
+| Done | User chooses: the suggestions, about two weeks, and stronger tapping |
+| Done | Change the numbers and check them with a simulation |
+| Open | User tries the new pacing |
+
 ## Change log
 
 Newest first.
 
 | Date | Repository | Branch | Change |
 | --- | --- | --- | --- |
+| 2027-01-01 | `idle_mobile_game` | `feature/slower-smithing` | Using a stage arrow turns Auto off, so the hero stays on the chosen stage |
+| 2027-01-01 | `idle_mobile_game` | `feature/slower-smithing` | Made smithing slower and its upgrades weaker, aiming at about two weeks for an AFK player, and made tapping the furnace take a share of the bar's time |
+| 2027-01-01 | `idle_mobile_dev` | `docs/slower-smithing` | Planned slower smithing and weaker upgrades |
 | 2027-01-01 | `idle_mobile_game` | `feature/offline-progress` | Added offline progress: the time away plays at half speed for up to 24 hours, also after the app was in the background; the hero ends on the highest stage cleared; smelting continues; a welcome back popup; a "+1h" testing button; save version 5 |
 | 2027-01-01 | `idle_mobile_dev` | `docs/offline-plan` | Added offline progress: half speed, up to 24 hours, moving up stages, and smelting at half speed |
 | 2027-01-01 | `idle_mobile_game` | `feature/blacksmith-upgrades` | Step 3: added blacksmith upgrades (smelting speed, next bar, furnaces; gel first, then bars) and hero upgrades paid with bars (damage, health, gold, gel, finger damage, finger size), and save version 4 |
