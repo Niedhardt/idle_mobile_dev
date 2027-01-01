@@ -191,9 +191,9 @@ The game keeps earning while it is closed, at half speed and for at most
 | --- | --- |
 | Time away | The save records the time. On start, the time since then counts, up to 24 hours. Less than 1 minute counts as nothing. If the clock went backwards, nothing is given. |
 | How much slower | Half the speed of playing with the app open. 2 hours away count as 1 hour of play. |
-| What is earned | The battle is played in the background for that time, with Auto on and the hero's current upgrades, but no finger and no buying. The hero moves up stages and can be defeated, just as when playing. |
+| What is earned | The battle is played in the background for that time, with the hero's current upgrades and Auto as the player left it, but no finger and no buying. With Auto on, the hero moves up stages. With Auto off, it repeats the chosen stage, so a player can farm a colour of gel while away. The hero can be defeated, just as when playing. |
 | Long absences | To start quickly, at most 1 hour of battle is played in full. For the rest, the gold, gel and experience per second of the last 30 minutes is used. |
-| Stage afterwards | The hero starts a new run on the highest stage it cleared while away, with full health. It does not end on a stage it cannot hold. |
+| Stage afterwards | With Auto on, the hero starts a new run on the highest stage it cleared while away, with full health. It does not end on a stage it cannot hold. With Auto off, it stays on the chosen stage with Auto off, unless it was defeated there; then it is treated as Auto on. |
 | Blacksmith | Smelting continues at half speed, with the gel that was there and the gel earned. |
 | Welcome back | A popup shows the time away, the gold, each gel, the bars, the experience and the stages, with a Collect button. |
 | Testing | A testing button in debug builds pretends the app was away for 1 hour, to see the popup without waiting. |
@@ -266,6 +266,7 @@ only purple slimes live, so no green, blue or red gel comes in.
 | Done | Try drops of weaker gel from every slime |
 | Done | User asks for 1 gel per slime instead of 1, 2, 4 and 8 |
 | Done | User asks to remove the weaker gel: players go back to earlier stages |
+| Done | With Auto off, the hero stays on the chosen stage while away, so players can farm gel offline |
 
 ## Change log
 
@@ -273,6 +274,7 @@ Newest first.
 
 | Date | Repository | Branch | Change |
 | --- | --- | --- | --- |
+| 2027-01-01 | `idle_mobile_game` | `main` | With Auto off, the hero stays on the chosen stage while away |
 | 2027-01-01 | `idle_mobile_game` | `main` | Removed the weaker gel: slimes drop only gel of their own colour, so players go back to earlier stages for it |
 | 2027-01-01 | `idle_mobile_game` | `main` | Every slime drops 1 gel of its own colour, instead of 1, 2, 4 and 8 |
 | 2027-01-01 | `idle_mobile_game` | `main` | Every slime also drops 1 gel of each weaker colour, so AFK players on stage 13 get every colour |
