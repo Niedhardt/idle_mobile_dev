@@ -27,6 +27,7 @@ These live in this repository only:
 | `TODO.md` | Things we want to do later | When something is postponed or suggested for later |
 | `QUESTIONS.md` | Claude's questions for the user | When a question comes up, or is answered |
 
+- Write questions, TODOs and tasks as table rows, not lists.
 - Read `PLANNING.md` and `QUESTIONS.md` before starting work.
 - When a `TODO.md` item is started, move it to `PLANNING.md`.
 - When a question is answered, move it to "Answered" with the answer.
