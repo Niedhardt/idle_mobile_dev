@@ -5,4 +5,6 @@ start on it.
 
 | # | Task | Details | Added |
 | --- | --- | --- | --- |
-| | _Nothing here yet_ | | |
+| 1 | Work out the endless progression in detail | The part of Idle Obelisk Miner we want to keep. Also decide what should be different. | 2027-01-01 |
+| 2 | Decide what the first playable version contains | | 2027-01-01 |
+| 3 | Plan the release | Includes whether to use ads or in-app purchases. | 2027-01-01 |
