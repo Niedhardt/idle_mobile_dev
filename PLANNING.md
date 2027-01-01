@@ -268,6 +268,30 @@ only purple slimes live, so no green, blue or red gel comes in.
 | Done | User asks to remove the weaker gel: players go back to earlier stages |
 | Done | With Auto off, the hero stays on the chosen stage while away, so players can farm gel offline |
 
+### Bats (built)
+
+The user chose bats, on new stages after the slimes, and that bars need their
+material too.
+
+| Part | How it works |
+| --- | --- |
+| Stages | Slimes on stages 1 to 13, bats on 14 to 26, mixed the same way: stage 14 is only green bats, stage 26 only purple bats. |
+| Stats | Green bats have twice the stats of purple slimes, and each colour doubles: 300, 600, 1200 and 2400 health. Damage, gold and experience are 40, 80, 160 and 320. |
+| Drops | 1 wing of their own colour. |
+| Bars | Green bars need only green gel. Blue bars also need 5 green wings, red bars 5 blue wings and purple bars 5 red wings. |
+| Look | Bats fly above the ground, flap their wings, swoop down to attack and drop when defeated. |
+| Saves | Version 7, with the wings. Older saves still load. |
+
+The numbers are a first guess. With Auto on, a hero strong enough for stage 13
+moves on to the bats and is defeated there, then starts over from stage 1,
+like at any stage it cannot clear.
+
+| Status | Task |
+| --- | --- |
+| Done | User chooses the monster, where it appears and what its material is for |
+| Done | Build bats, wings and bars that need wings |
+| To do | User tries the bats and their numbers |
+
 ### Materials (built)
 
 The user decided: what monsters drop is called materials, because later
@@ -332,6 +356,7 @@ Newest first.
 
 | Date | Repository | Branch | Change |
 | --- | --- | --- | --- |
+| 2027-01-01 | `idle_mobile_game` | `main` | Added bats on stages 14 to 26, which drop wings; blue, red and purple bars also need wings; save version 7 |
 | 2027-01-01 | `idle_mobile_game` | `main` | Renamed gel to materials: each kind of monster drops its own material, and slimes drop gel; save version 6 |
 | 2027-01-01 | `idle_mobile_game` | `main` | Added unlock popups: when the blacksmith unlocks, a popup with Go takes the player there |
 | 2027-01-01 | `idle_mobile_game` | `main` | Added a stats popup, opened by tapping the player level |
